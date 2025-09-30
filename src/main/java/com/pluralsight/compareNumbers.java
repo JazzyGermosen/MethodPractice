@@ -22,5 +22,17 @@ public class compareNumbers {
             // this is an easier way of righting the function above^^^
         }
 
+        public static boolean isPositive(double number){
+        if (number > 0){
+            return true;
+        }
+        else{
+            return false;
+        }
+        // return number > 0;
+
+
+        }
+
 
 }
